@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>real rose · leaves after stem · valentine</title>
+    <!-- separate CSS file -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="valentine-garden">
+        <h1 class="title">🌹 SURPRISE TO SEE SOMETHING 🌹</h1>
+        
+        <!-- clickable seed box -->
+        <div class="seed-heart" id="seedTrigger" role="button" tabindex="0" aria-label="click to grow valentine rose">
+            <div class="seed-icon">👩🏻‍❤️‍👨🏼</div>
+            <div class="click-pulse"></div>
+            <span class="click-text">press</span>
+        </div>
+
+        <!-- growing canvas where magic happens -->
+        <div class="bloom-stage" id="bloomStage">
+            <div class="garden-bed" id="gardenBed">
+                <!-- all rose elements injected via js -->
+            </div>
+        </div>
+
+        <!-- happy valentine message (hidden until final) -->
+        <div class="valentine-message" id="valentineMessage">
+            <span class="heart-big">❤️</span>
+            <span class="message-text">Happy Valentine's Day Ringki darling</span>
+            <span class="heart-big">❤️</span>
+        </div>
+    </div>
+
+    <!-- separate JS file -->
+    <script src="main.js"></script>
+</body>
+</html>
